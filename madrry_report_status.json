@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "asof": "2026-11-19",
-  "generated_at": "2026-11-20T00:22:18.089876+00:00",
-  "sha256": "34419ded91560f39427e883855de86dc6be2627f8614135a3ed3354d156e2088",
+  "asof": "2026-12-03",
+  "generated_at": "2026-12-04T00:24:23.288060+00:00",
+  "sha256": "48211edebe10216ad36e7eab6f8ab39ecd56cfde9e1a766cbc59cb5c7cf59aa5",
   "errors": 0,
   "warnings": 0,
   "market_asofs": {
-    "^IXIC": "2026-11-19",
-    "^NDX": "2026-11-19",
-    "^GSPC": "2026-11-19",
-    "IWM": "2026-11-19"
+    "^IXIC": "2026-12-03",
+    "^NDX": "2026-12-03",
+    "^GSPC": "2026-12-03",
+    "IWM": "2026-12-03"
   },
-  "feed_refreshed_at": "2026-11-20T22:15:54.579039+00:00",
+  "feed_refreshed_at": "2026-12-04T03:57:59.262014+00:00",
   "feed_asofs": {
-    "swing_consol": "2026-11-19",
-    "martin_scan": "2026-11-19",
-    "qulla_scan": "2026-11-19",
-    "ep_scan": "2026-11-19",
-    "vcp_scan": "2026-11-19",
-    "tighten_scan": "2026-11-19",
-    "trilogy_ready_to_buy": "2026-11-19"
+    "swing_consol": "2026-12-03",
+    "martin_scan": "2026-12-03",
+    "qulla_scan": "2026-12-03",
+    "ep_scan": "2026-12-03",
+    "vcp_scan": "2026-12-03",
+    "tighten_scan": "2026-12-03",
+    "trilogy_ready_to_buy": "2026-12-03"
   }
 }
