@@ -2,7 +2,7 @@
   "schema_version": 1,
   "asof": "2026-12-03",
   "generated_at": "2026-12-04T00:24:23.288060+00:00",
-  "sha256": "890d058f134d70f8dd11d2d368fa1758d3eacf734375049d10832533138afe00",
+  "sha256": "805977ba1b73b5e053e4ef39809dae835ffb59cec5106b12f1f1ed204df7e3bd",
   "errors": 0,
   "warnings": 0,
   "market_asofs": {
@@ -11,7 +11,7 @@
     "^GSPC": "2026-12-03",
     "IWM": "2026-12-03"
   },
-  "feed_refreshed_at": "2026-12-04T22:00:55.283426+00:00",
+  "feed_refreshed_at": "2026-12-04T22:34:01.658033+00:00",
   "feed_asofs": {
     "swing_consol": "2026-12-03",
     "martin_scan": "2026-12-03",
